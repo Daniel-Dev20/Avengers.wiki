@@ -1,1 +1,1 @@
-Bienvenido a la pagian de Avengers wiki!
+Bienvenido a la pagina de Avengers wiki!
